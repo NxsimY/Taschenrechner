@@ -1,0 +1,21 @@
+num1 = int(input("Enter 1st: "))
+num2 = int(input("Enter 2: "))
+art = input("Rechenart (+, -, *, /): ")
+
+if art == "+":
+    print(f"Ergebnis: {num1 + num2}")
+
+elif art == "-":
+    print(f"Ergebnis: {num1 - num2}")
+
+elif art == "*":
+    print(f"Ergebnis: {num1 * num2}")
+
+elif art == "/":
+    if num2 == 0:
+        print("Division durch 0 ist nicht erlaubt.")
+    else:
+        print(f"Ergebnis: {num1 / num2}")
+
+else:
+    print("Ungültige Rechenart.")
